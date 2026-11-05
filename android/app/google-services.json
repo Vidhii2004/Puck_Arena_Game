@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "454977081910",
+    "project_id": "puck-arena-7eace",
+    "storage_bucket": "puck-arena-7eace.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454977081910:android:95ec46e4feeb0d565a3e97",
+        "android_client_info": {
+          "package_name": "com.example.puckarena"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBx8Fj2W3mSHUOGU7Q4u3sHQyr2jNe9P4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
