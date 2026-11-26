@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:puckarena/screens/leaderboard_ranked_screen.dart';
-import 'package:puckarena/services/user_manager.dart';
+import 'package:puckarena/features/leaderboard/screens/leaderboard_ranked_screen.dart';
+import 'package:puckarena/core/services/user_manager.dart';
 
 void main() {
   testWidgets('LeaderboardRankedScreen renders parchment, tabs, and user bar', (WidgetTester tester) async {

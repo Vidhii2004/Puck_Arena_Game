@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:puckarena/services/leaderboard_service.dart';
-import 'package:puckarena/screens/leaderboard_ranked_screen.dart';
+import 'package:puckarena/features/leaderboard/services/leaderboard_service.dart';
+import 'package:puckarena/features/leaderboard/screens/leaderboard_ranked_screen.dart';
 
 void main() {
   test('LeaderboardPlayer model tests', () {

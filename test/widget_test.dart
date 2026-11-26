@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:puckarena/screens/daily_spin_screen.dart';
-import 'package:puckarena/screens/gameplay_tutorial_screen.dart';
-import 'package:puckarena/screens/one_vs_one_game_screen.dart';
-import 'package:puckarena/screens/rank_match_finder_screen.dart';
-import 'package:puckarena/screens/ranked_game_ready_screen.dart';
-import 'package:puckarena/screens/ranked_match_game_screen.dart';
+import 'package:puckarena/features/shop/screens/daily_spin_screen.dart';
+import 'package:puckarena/features/gameplay/screens/gameplay_tutorial_screen.dart';
+import 'package:puckarena/features/gameplay/screens/one_vs_one_game_screen.dart';
+import 'package:puckarena/features/ranked/screens/rank_match_finder_screen.dart';
+import 'package:puckarena/features/ranked/screens/ranked_game_ready_screen.dart';
+import 'package:puckarena/features/ranked/screens/ranked_match_game_screen.dart';
 
 void main() {
   testWidgets('GameplayTutorialScreen renders tutorial and start button', (WidgetTester tester) async {
